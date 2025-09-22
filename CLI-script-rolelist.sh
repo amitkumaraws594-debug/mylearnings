@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# this is second version
 # --- Configuration ---
 # Your EC2 instance's public IP address or public DNS name
 INSTANCE_IP="16.171.182.41"
